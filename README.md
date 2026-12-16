@@ -1,8 +1,8 @@
 ## Hi there 👋
 
-🌱 I’m currently learning about CyberSecurity while watching videos from Y Combinator's startup school ... 
+🌱 I’m currently attempting to read all the books on Harvard's Classics list, which you can find here: https://youtu.be/oDFwifZhylo?si=O08Ukta2sHQvEGlW 
 
-My name is Josie Scott and I hope you'll visit : https://gi-josie.github.io/ 
+My name is Josie Scott and I hope you'll visit : https://gi-josie.github.io/gi-Josie/vcard-hscroll.html
 
 <!--
 **gi-Josie/gi-Josie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
